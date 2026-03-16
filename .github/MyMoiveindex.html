@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Movies</title>
+  <link rel="stylesheet" href="styles.css"/>
+<script src="app.js" defer></script>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+
+
+
+
+
+    
+<header class="app-header">
+  <h1 class="brand">MyMovies</h1>
+
+  <!-- switch -->
+  <button
+    id="themeSwitch"
+    class="theme-switch"
+    aria-label="Skift tema"
+    aria-pressed="false"
+    data-checked="false"
+    title="Skift mellem lys/mørk"
+  >
+    <span class="thumb">
+      <span class="icon sun" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+        </svg>
+      </span>
+      <span class="icon moon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </span>
+    </span>
+  </button>
+
+
+  </header>
+
+  <main id="app" class="view">
+    <section id="homeView" class="screen active" aria-label="Forside">
+      <section class="row">
+        <div class="row-header">
+          <h2>Now Showing</h2>
+          <button class="see-more" data-section="now_playing">See more</button>
+        </div>
+        <div id="nowPlaying" class="poster-row" role="list"></div>
+      </section>
+
+      <section class="row">
+        <div class="row-header">
+          <h2>Popular</h2>
+          <button class="see-more" data-section="popular">See more</button>
+        </div>
+        <div id="popular" class="list-row" role="list"></div>
+      </section>
+    </section>
+
+    
+    <section id="detailView" class="screen" aria-label="Detalje">
+      <div id="videoContainer" class="video-container"></div>
+      <article class="details">
+        <button id="backBtn" class="back-btn" aria-label="Tilbage">← Back</button>
+        <h2 id="detailTitle"></h2>
+        <div class="meta">
+          <span id="rating" class="chip"></span>
+          <span id="genres" class="chips"></span>
+        </div>
+        <p id="overview" class="overview"></p>
+      </article>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="bundnavigation">
+    <button class="tab active" data-nav="home">🎬</button>
+    <button class="tab" data-nav="bookmarks" disabled>🔖</button>
+    <button class="tab" data-nav="profile" disabled>🎞️</button>
+  </nav>
+
+  <script src="app.js" type="module"></script>
+
+
+
+
+
+</body>
+</html>
